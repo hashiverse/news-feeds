@@ -6,7 +6,6 @@
     <docs>https://github.com/hashiverse/news-feeds</docs>
   </head>
   <body>
-    <outline text="Internet Archive Blogs" type="rss" xmlUrl="http://blog.archive.org/feed/" htmlUrl="https://blog.archive.org/" category="/topic/news" />
     <outline text="Sputnik International - Breaking News &amp; Analysis - Radio, Photos, Videos, Infographics" type="rss" xmlUrl="http://en.rian.ru/export/rss2/index.xml" htmlUrl="https://en.rian.ru/" category="/country/ru,/topic/news" />
     <outline text="ABC News: Politics" type="rss" xmlUrl="http://feeds.abcnews.com/abcnews/politicsheadlines" htmlUrl="https://abcnews.com/" category="/topic/politics,/topic/news" />
     <outline text="BBC News - Business" type="rss" xmlUrl="http://feeds.bbci.co.uk/news/business/rss.xml" htmlUrl="https://bbci.co.uk/" category="/country/gb,/topic/business,/topic/news,/public-broadcaster" />
@@ -21,7 +20,6 @@
     <outline text="NY Mag" type="rss" xmlUrl="http://feeds.feedburner.com/JonathanChaitRssFeed" htmlUrl="https://feedburner.com/" category="/topic/news" />
     <outline text="MediaShift" type="rss" xmlUrl="http://feeds.feedburner.com/pbs/mediashift-blog" htmlUrl="https://feedburner.com/" category="/topic/news" />
     <outline text="Political Wire" type="rss" xmlUrl="http://feeds.feedburner.com/PoliticalWire" htmlUrl="https://feedburner.com/" category="/topic/politics,/topic/news" />
-    <outline text="RealClearPolitics - Homepage" type="rss" xmlUrl="http://feeds.feedburner.com/realclearpolitics/qlMj" htmlUrl="https://feedburner.com/" category="/topic/politics,/topic/news" />
     <outline text="SCOTUSblog" type="rss" xmlUrl="http://feeds.feedburner.com/scotusblog/pFXs" htmlUrl="https://feedburner.com/" category="/topic/news" />
     <outline text="Editor's Blog" type="rss" xmlUrl="http://feeds.feedburner.com/talking-points-memo" htmlUrl="https://feedburner.com/" category="/topic/news" />
     <outline text="The Daily Beast Latest Articles" type="rss" xmlUrl="http://feeds.feedburner.com/thedailybeast/articles" htmlUrl="https://feedburner.com/" category="/topic/news" />
@@ -47,13 +45,7 @@
     <outline text="Sports" type="rss" xmlUrl="http://feeds.washingtonpost.com/rss/sports/blogs-columns" htmlUrl="https://washingtonpost.com/" category="/country/us,/topic/sports,/topic/news" />
     <outline text="World" type="rss" xmlUrl="http://feeds.washingtonpost.com/rss/world" htmlUrl="https://washingtonpost.com/" category="/country/us,/topic/news" />
     <outline text="George Lakoff" type="rss" xmlUrl="http://georgelakoff.com/feed/" htmlUrl="https://georgelakoff.com/" category="/topic/news" />
-    <outline text="Hacker News: Newest" type="rss" xmlUrl="http://hnrss.org/newest?points=200" htmlUrl="https://hnrss.org/" category="/topic/news" />
-    <outline text="Top Headlines" type="rss" xmlUrl="http://hosted2.ap.org/atom/APDEFAULT/3d281c11a96b4ad082fe88aa0db04305" htmlUrl="https://hosted2.ap.org/" category="/topic/news" />
-    <outline text="Technology Headlines" type="rss" xmlUrl="http://hosted2.ap.org/atom/APDEFAULT/495d344a0d10421e9baa8ee77029cfbd" htmlUrl="https://hosted2.ap.org/" category="/topic/technology,/topic/news" />
-    <outline text="Politics Headlines" type="rss" xmlUrl="http://hosted2.ap.org/atom/APDEFAULT/89ae8247abe8493fae24405546e9a1aa" htmlUrl="https://hosted2.ap.org/" category="/topic/politics,/topic/news" />
-    <outline text="Business Headlines" type="rss" xmlUrl="http://hosted2.ap.org/atom/APDEFAULT/f70471f764144b2fab526d39972d37b3" htmlUrl="https://hosted2.ap.org/" category="/topic/business,/topic/news" />
     <outline text="Paul Krugman" type="rss" xmlUrl="http://krugman.blogs.nytimes.com/feed/" htmlUrl="https://krugman.blogs.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="Mediagazer" type="rss" xmlUrl="http://mediagazer.com/feed.xml" htmlUrl="https://mediagazer.com/" category="/topic/news" />
     <outline text="Monday Note - Medium" type="rss" xmlUrl="http://mondaynote.com/feed" htmlUrl="https://mondaynote.com/" category="/topic/news" />
     <outline text="Motherboard" type="rss" xmlUrl="http://motherboard.vice.com/en_us/rss" htmlUrl="https://motherboard.vice.com/" category="/topic/news" />
     <outline text="Om Malik" type="rss" xmlUrl="http://om.co/feed/" htmlUrl="https://om.co/" category="/topic/news" />
@@ -64,7 +56,6 @@
     <outline text="World | Deutsche Welle" type="rss" xmlUrl="http://rss.dw.de/rdf/rss-en-world" htmlUrl="https://dw.de/" category="/country/de,/topic/news" />
     <outline text="NYT &gt; Politics" type="rss" xmlUrl="http://rss.nytimes.com/services/xml/rss/nyt/Politics.xml" htmlUrl="https://nytimes.com/" category="/country/us,/topic/politics,/topic/news" />
     <outline text="NYT &gt; Sunday Review" type="rss" xmlUrl="http://rss.nytimes.com/services/xml/rss/nyt/sunday-review.xml" htmlUrl="https://nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="GANNETT Syndication Service" type="rss" xmlUrl="http://rssfeeds.usatoday.com/UsatodaycomMovies-TopStories" htmlUrl="https://rssfeeds.usatoday.com/" category="/topic/news" />
     <outline text="Stratechery by Ben Thompson" type="rss" xmlUrl="http://stratechery.com/feed/" htmlUrl="https://stratechery.com/" category="/topic/technology,/topic/news" />
     <outline text="All TPM News" type="rss" xmlUrl="http://talkingpointsmemo.com/feed/all" htmlUrl="https://talkingpointsmemo.com/" category="/topic/news" />
     <outline text="ThinkProgress" type="rss" xmlUrl="http://thinkprogress.org/feed" htmlUrl="https://thinkprogress.org/" category="/topic/news" />
@@ -86,7 +77,6 @@
     <outline text="Engadget RSS Feed" type="rss" xmlUrl="http://www.engadget.com/rss.xml" htmlUrl="https://www.engadget.com/" category="/topic/news" />
     <outline text="POLITICO" type="rss" xmlUrl="http://www.europeanvoice.com/feed/" htmlUrl="https://www.europeanvoice.com/" category="/topic/politics,/topic/news" />
     <outline text="Internet History Podcast" type="rss" xmlUrl="http://www.internethistorypodcast.com/feed/" htmlUrl="https://www.internethistorypodcast.com/" category="/topic/news" />
-    <outline text="memeorandum" type="rss" xmlUrl="http://www.memeorandum.com/feed.xml" htmlUrl="https://www.memeorandum.com/" category="/topic/news" />
     <outline text="Nieman Lab" type="rss" xmlUrl="http://www.niemanlab.org/feed/" htmlUrl="https://www.niemanlab.org/" category="/topic/news" />
     <outline text="Politics : NPR" type="rss" xmlUrl="http://www.npr.org/rss/rss.php?id=1014" htmlUrl="https://www.npr.org/" category="/country/us,/topic/politics,/topic/news,/public-broadcaster" />
     <outline text="NYT &gt; Americas" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Americas.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
@@ -114,7 +104,6 @@
     <outline text="SPIEGEL ONLINE - International" type="rss" xmlUrl="http://www.spiegel.de/international/business/index.rss" htmlUrl="https://www.spiegel.de/" category="/country/de,/topic/news" />
     <outline text="SPIEGEL ONLINE - International" type="rss" xmlUrl="http://www.spiegel.de/international/europe/index.rss" htmlUrl="https://www.spiegel.de/" category="/country/de,/topic/news" />
     <outline text="SPIEGEL ONLINE - International" type="rss" xmlUrl="http://www.spiegel.de/international/index.rss" htmlUrl="https://www.spiegel.de/" category="/country/de,/topic/news" />
-    <outline text="Techmeme" type="rss" xmlUrl="http://www.techmeme.com/index.xml" htmlUrl="https://www.techmeme.com/" category="/topic/technology,/topic/news" />
     <outline text="The Atlantic" type="rss" xmlUrl="http://www.theatlantic.com/feed/all/" htmlUrl="https://www.theatlantic.com/" category="/topic/news" />
     <outline text="Books | The Guardian" type="rss" xmlUrl="http://www.theguardian.com/books/rss" htmlUrl="https://www.theguardian.com/" category="/country/gb,/topic/news" />
     <outline text="Diversity And Equality | The Guardian" type="rss" xmlUrl="http://www.theguardian.com/business/diversity-and-equality/rss" htmlUrl="https://www.theguardian.com/" category="/country/gb,/topic/news" />
@@ -139,11 +128,8 @@
     <outline text="International: Top News And Analysis" type="rss" xmlUrl="https://www.cnbc.com/id/100727362/device/rss/rss.html" htmlUrl="https://www.cnbc.com/" category="/topic/news" />
     <outline text="NDTV News - World-news" type="rss" xmlUrl="http://feeds.feedburner.com/ndtvnews-world-news" htmlUrl="https://feedburner.com/" category="/topic/news" />
     <outline text="NYT &gt; World News" type="rss" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/World.xml" htmlUrl="https://nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="Top stories - Google News" type="rss" xmlUrl="https://news.google.com/rss" htmlUrl="https://news.google.com/" category="/topic/news" />
-    <outline text="World News" type="rss" xmlUrl="https://www.reddit.com/r/worldnews/.rss" htmlUrl="https://www.reddit.com/" category="/topic/news" />
     <outline text="World News Headlines, Latest International News, World Breaking News - Times of India" type="rss" xmlUrl="https://timesofindia.indiatimes.com/rssfeeds/296589292.cms" htmlUrl="https://timesofindia.indiatimes.com/" category="/topic/news" />
     <outline text="World news | The Guardian" type="rss" xmlUrl="https://www.theguardian.com/world/rss" htmlUrl="https://www.theguardian.com/" category="/country/gb,/topic/news" />
-    <outline text="Yahoo News - Latest News &amp; Headlines" type="rss" xmlUrl="https://www.yahoo.com/news/rss" htmlUrl="https://www.yahoo.com/" category="/country/us,/topic/news" />
     <outline text="BBC News" type="rss" xmlUrl="https://feeds.bbci.co.uk/news/rss.xml" htmlUrl="https://www.bbc.com/news" category="/country/gb,/topic/news,/public-broadcaster" />
     <outline text="ARTE Info" type="rss" xmlUrl="https://www.arte.tv/sites/news/feed/" htmlUrl="https://www.arte.tv/en/news/" category="/country/fr,/country/de,/region/europe,/topic/news,/public-broadcaster" />
     <outline text="Deutsche Welle" type="rss" xmlUrl="https://rss.dw.com/rdf/rss-en-all" htmlUrl="https://www.dw.com/en/" category="/country/de,/region/europe,/topic/news,/public-broadcaster" />
