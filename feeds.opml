@@ -28,7 +28,7 @@
     <outline text="FOX News" type="rss" xmlUrl="http://feeds.foxnews.com/foxnews/latest" htmlUrl="https://foxnews.com/" category="/country/us,/topic/news" />
     <outline text="FOX News" type="rss" xmlUrl="http://feeds.foxnews.com/foxnews/politics?format=xml" htmlUrl="https://foxnews.com/" category="/country/us,/topic/news" />
     <outline text="L.A. Times - Movie Reviews" type="rss" xmlUrl="http://feeds.latimes.com/movies/reviews/" htmlUrl="https://latimes.com/" category="/topic/news" />
-    <outline text="NYT &gt; Books" type="rss" xmlUrl="http://feeds.nytimes.com/nyt/rss/Books" htmlUrl="https://nytimes.com/" category="/country/us,/topic/news" />
+    <outline text="NYT &gt; Books" type="rss" xmlUrl="http://feeds.nytimes.com/nyt/rss/Books" htmlUrl="https://nytimes.com/" category="/country/us,/topic/books" />
     <outline text="APM Reports" type="rss" xmlUrl="http://feeds.publicradio.org/public_feeds/apm-reports/rss/rss" htmlUrl="https://publicradio.org/" category="/topic/news" />
     <outline text="Reuters: Money News" type="rss" xmlUrl="http://feeds.reuters.com/reuters/INbusinessNews" htmlUrl="https://reuters.com/" category="/country/us,/topic/news" />
     <outline text="Reuters: World News" type="rss" xmlUrl="http://feeds.reuters.com/reuters/worldNews" htmlUrl="https://reuters.com/" category="/country/us,/topic/news" />
@@ -54,8 +54,8 @@
     <outline text="Dave Winer" type="rss" xmlUrl="http://radio3.io/users/davewiner/rss.xml" htmlUrl="https://radio3.io/" category="/topic/news" />
     <outline text="CBC | World News" type="rss" xmlUrl="http://rss.cbc.ca/lineup/world.xml" htmlUrl="https://cbc.ca/" category="/country/ca,/topic/news,/public-broadcaster" />
     <outline text="World | Deutsche Welle" type="rss" xmlUrl="http://rss.dw.de/rdf/rss-en-world" htmlUrl="https://dw.de/" category="/country/de,/topic/news" />
-    <outline text="NYT &gt; Politics" type="rss" xmlUrl="http://rss.nytimes.com/services/xml/rss/nyt/Politics.xml" htmlUrl="https://nytimes.com/" category="/country/us,/topic/politics,/topic/news" />
-    <outline text="NYT &gt; Sunday Review" type="rss" xmlUrl="http://rss.nytimes.com/services/xml/rss/nyt/sunday-review.xml" htmlUrl="https://nytimes.com/" category="/country/us,/topic/news" />
+    <outline text="NYT &gt; Politics" type="rss" xmlUrl="http://rss.nytimes.com/services/xml/rss/nyt/Politics.xml" htmlUrl="https://nytimes.com/" category="/country/us,/topic/politics" />
+    <outline text="NYT &gt; Sunday Review" type="rss" xmlUrl="http://rss.nytimes.com/services/xml/rss/nyt/sunday-review.xml" htmlUrl="https://nytimes.com/" category="/country/us,/topic/sunday" />
     <outline text="Stratechery by Ben Thompson" type="rss" xmlUrl="http://stratechery.com/feed/" htmlUrl="https://stratechery.com/" category="/topic/technology,/topic/news" />
     <outline text="All TPM News" type="rss" xmlUrl="http://talkingpointsmemo.com/feed/all" htmlUrl="https://talkingpointsmemo.com/" category="/topic/news" />
     <outline text="ThinkProgress" type="rss" xmlUrl="http://thinkprogress.org/feed" htmlUrl="https://thinkprogress.org/" category="/topic/news" />
@@ -79,24 +79,24 @@
     <outline text="Internet History Podcast" type="rss" xmlUrl="http://www.internethistorypodcast.com/feed/" htmlUrl="https://www.internethistorypodcast.com/" category="/topic/news" />
     <outline text="Nieman Lab" type="rss" xmlUrl="http://www.niemanlab.org/feed/" htmlUrl="https://www.niemanlab.org/" category="/topic/news" />
     <outline text="Politics : NPR" type="rss" xmlUrl="http://www.npr.org/rss/rss.php?id=1014" htmlUrl="https://www.npr.org/" category="/country/us,/topic/politics,/topic/news,/public-broadcaster" />
-    <outline text="NYT &gt; Americas" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Americas.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Arts" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Arts.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Asia Pacific" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Food" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/DiningandWine.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Europe" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Europe.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Fashion &amp; Style" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Health" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Health.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/health,/topic/news" />
-    <outline text="NYT &gt; Movies" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Movies.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; N.Y. / Region" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/NYRegion.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Obituaries" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Obituaries.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Opinion" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Opinion.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Science" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Science.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/science,/topic/news" />
-    <outline text="NYT &gt; Sports" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Sports.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/sports,/topic/news" />
-    <outline text="NYT &gt; Television" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Television.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Theater" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Theater.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
+    <outline text="NYT &gt; Americas" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Americas.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/region/americas" />
+    <outline text="NYT &gt; Arts" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Arts.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/arts" />
+    <outline text="NYT &gt; Asia Pacific" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/AsiaPacific.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/region/asia" />
+    <outline text="NYT &gt; Food" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/DiningandWine.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/food" />
+    <outline text="NYT &gt; Europe" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Europe.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/region/europe" />
+    <outline text="NYT &gt; Fashion &amp; Style" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/FashionandStyle.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/fashion" />
+    <outline text="NYT &gt; Health" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Health.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/health" />
+    <outline text="NYT &gt; Movies" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Movies.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/movies" />
+    <outline text="NYT &gt; N.Y. / Region" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/NYRegion.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/ny" />
+    <outline text="NYT &gt; Obituaries" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Obituaries.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/obituaries" />
+    <outline text="NYT &gt; Opinion" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Opinion.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/opinion" />
+    <outline text="NYT &gt; Science" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Science.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/science" />
+    <outline text="NYT &gt; Sports" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Sports.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/sports" />
+    <outline text="NYT &gt; Television" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Television.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/television" />
+    <outline text="NYT &gt; Theater" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/Theater.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/theater" />
     <outline text="New York" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/TheCity.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; World" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/World.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
-    <outline text="NYT &gt; Business Day" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/WorldBusiness.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/business,/topic/news" />
+    <outline text="NYT &gt; World" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/World.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/region/world" />
+    <outline text="NYT &gt; Business Day" type="rss" xmlUrl="http://www.nytimes.com/services/xml/rss/nyt/WorldBusiness.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/business" />
     <outline text="Dan Barry" type="rss" xmlUrl="http://www.nytimes.com/svc/collections/v1/publish/http://www.nytimes.com/by/dan-barry/rss.xml" htmlUrl="https://www.nytimes.com/" category="/country/us,/topic/news" />
     <outline text="POLITICO - TOP Stories" type="rss" xmlUrl="http://www.politico.com/rss/politicopicks.xml" htmlUrl="https://www.politico.com/" category="/topic/politics,/topic/news" />
     <outline text="Poynter - A global leader in journalism." type="rss" xmlUrl="http://www.poynter.org/feed/" htmlUrl="https://www.poynter.org/" category="/topic/news" />
@@ -127,7 +127,7 @@
     <outline text="CNN.com - RSS Channel - World" type="rss" xmlUrl="http://rss.cnn.com/rss/edition_world.rss" htmlUrl="https://cnn.com/" category="/country/us,/topic/news" />
     <outline text="International: Top News And Analysis" type="rss" xmlUrl="https://www.cnbc.com/id/100727362/device/rss/rss.html" htmlUrl="https://www.cnbc.com/" category="/topic/news" />
     <outline text="NDTV News - World-news" type="rss" xmlUrl="http://feeds.feedburner.com/ndtvnews-world-news" htmlUrl="https://feedburner.com/" category="/topic/news" />
-    <outline text="NYT &gt; World News" type="rss" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/World.xml" htmlUrl="https://nytimes.com/" category="/country/us,/topic/news" />
+    <outline text="NYT &gt; World News" type="rss" xmlUrl="https://rss.nytimes.com/services/xml/rss/nyt/World.xml" htmlUrl="https://nytimes.com/" category="/country/us,/region/world" />
     <outline text="World News Headlines, Latest International News, World Breaking News - Times of India" type="rss" xmlUrl="https://timesofindia.indiatimes.com/rssfeeds/296589292.cms" htmlUrl="https://timesofindia.indiatimes.com/" category="/topic/news" />
     <outline text="World news | The Guardian" type="rss" xmlUrl="https://www.theguardian.com/world/rss" htmlUrl="https://www.theguardian.com/" category="/country/gb,/topic/news" />
     <outline text="BBC News" type="rss" xmlUrl="https://feeds.bbci.co.uk/news/rss.xml" htmlUrl="https://www.bbc.com/news" category="/country/gb,/topic/news,/public-broadcaster" />
