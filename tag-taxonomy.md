@@ -6,7 +6,7 @@ Every tag in any `<outline category="...">` of `feeds.opml` MUST start with one 
 
 - `/country/<iso2>` — country, ISO 3166-1 alpha-2 lowercase. Open prefix; any 2-letter lowercase leaf accepted. Examples: `/country/za`, `/country/fr`, `/country/de`, `/country/us`, `/country/gb`, `/country/jp`.
 - `/region/<name>` — supranational region. Open prefix; any kebab-case leaf accepted. Examples: `/region/africa`, `/region/europe`, `/region/asia`, `/region/latam`, `/region/mena`.
-- `/topic/<slug>` — subject-matter topic. Initial allowed slugs: `news`, `politics`, `science`, `technology`, `cryptography`, `computer-science`, `privacy`, `business`, `economics`, `health`, `climate`, `culture`, `sports`.
+- `/topic/<slug>` — subject-matter topic. Initial allowed slugs: `news`, `politics`, `science`, `technology`, `cryptography`, `computer-science`, `privacy`, `business`, `economics`, `health`, `climate`, `culture`, `sports`, `books`, `arts`, `movies`, `television`, `theater`, `food`, `fashion`, `obituaries`, `opinion`, `sunday`, `ny`.
 - `/source-type/<kind>` — content medium. Initial allowed: `video`, `podcast`, `blog`, `wire`, `magazine`, `newspaper`.
 - `/public-broadcaster` — flag for state/public-funded broadcasters (BBC, ARTE, NPR, etc.). No leaf segment.
 
