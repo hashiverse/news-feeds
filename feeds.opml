@@ -148,5 +148,6 @@
     <outline text="Mediapart" type="rss" xmlUrl="https://www.mediapart.fr/articles/feed" htmlUrl="https://www.mediapart.fr/" category="/country/fr,/topic/news,/topic/politics" />
     <outline text="Tortoise" type="rss" xmlUrl="https://www.tortoisemedia.com/feed/" htmlUrl="https://www.tortoisemedia.com/" category="/country/gb,/topic/news" />
     <outline text="Computerphile" type="rss" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UC9-y-6csu5WGm29I7JiwpnA" htmlUrl="https://www.youtube.com/channel/UC9-y-6csu5WGm29I7JiwpnA" category="/topic/cryptography,/topic/computer-science,/source-type/video" />
+    <outline text="Second Summit: job market data and monthly reports" type="rss" xmlUrl="https://secondsummit.ai/jobs-data/feed.xml" htmlUrl="https://secondsummit.ai/jobs-data/" category="/country/us,/topic/economics" />
   </body>
 </opml>
